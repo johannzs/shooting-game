@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Tir - Cibles Flottantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <div class="score-board">
+                <div class="score">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="combo">
+                    <span class="label">Combo:</span>
+                    <span id="combo">0</span>
+                </div>
+                <div class="timer">
+                    <span class="label">Temps:</span>
+                    <span id="timer">60</span>s
+                </div>
+            </div>
+            
+            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="game-controls" id="gameControls">
+                <button id="startBtn" class="btn">Commencer</button>
+                <button id="pauseBtn" class="btn" disabled>Pause</button>
+                <button id="resetBtn" class="btn">Réinitialiser</button>
+            </div>
+        </header>
+
+        <main class="game-area" id="gameArea">
+            <div class="game-overlay" id="gameOverlay">
+                <div class="overlay-content">
+                    <h1>Jeu de Tir - Cibles Flottantes</h1>
+                    <p>Cliquez sur les cibles pour les faire flotter et les faire exploser !</p>
+                    <div class="instructions">
+                        <h3>Instructions:</h3>
+                        <ul>
+                            <li>🦄 <strong>Cibles Normales:</strong> Maintenez-les en l'air avec 4-5 clics avant qu'elles n'explosent</li>
+                            <li>⭐ <strong>Cibles Bonus:</strong> Cliquez une fois pour les faire exploser et gagner des points bonus</li>
+                            <li>💀 <strong>Cibles Malus:</strong> Évitez de cliquer dessus, elles vous font perdre des points</li>
+                        </ul>
+                    </div>
+                    <button id="overlayStartBtn" class="btn btn-large">Commencer à Jouer</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="game-footer">
+            <div class="stats">
+                <div class="stat">
+                    <span class="label">Cibles Manquées:</span>
+                    <span id="missedTargets">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Précision:</span>
+                    <span id="accuracy">0%</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
